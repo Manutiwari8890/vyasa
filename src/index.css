@@ -1,0 +1,64 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face {
+  font-family: "Instrument Serif";
+  src: local("Instrument Serif"),
+       url("https://fonts.gstatic.com/s/instrumentserif/v5/jizHRFtNs2ka5fXjeivQ4LroWlx-6zAjgn7MsNo.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+}
+
+
+
+@font-face {
+    font-family: 'JetBrains Mono';
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url('https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbv2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKwBNntkaToggR7BYRbKPx3cwhsk.woff2') format('woff2');
+    unicode-range: U +0460 -052F, U +1C80 -1C8A, U +20B4, U +2DE0 -2DFF, U + A640-A69F, U + FE2E-FE2F;
+}
+
+@theme{
+        --color-orange: #f5f0e8;
+        --color-surface: #ede7d9;
+        --color-surface2: #e4ddd0;
+        --color-gray: rgba(30, 90, 55, 0.14);
+        --color-teal: #1a6b3c;
+        --color-teal-dim: rgba(26, 107, 60, 0.12);
+        --color-teal-glow: rgba(26, 107, 60, 0.07);
+        --color-dark: #1c2e22;
+        --color-muted: #5a7a65;
+        --color-danger: #c0392b;
+        --color-gold: #b8860b;
+        --font-display: 'Instrument Serif', Georgia, serif;
+        --font-body: 'DM Sans', sans-serif;
+        --font-mono: 'JetBrains Mono', monospace;
+  }
+
+*{transition: all  0.2s ease-in-out; }
+nav.fixed{backdrop-filter: blur(12px);}
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+.grid-columns{inset: 0;
+    background-image: linear-gradient(rgba(26, 107, 60, 0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(26, 107, 60, 0.07) 1px, transparent 1px);
+    background-size: 48px 48px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 50%, black 0%, transparent 80%);}
+.swiper.swiper-initialized.swiper-horizontal.swiper-backface-hidden{
+  overflow: visible !important;
+  overflow-x: hidden;
+}    
+.swiper-pagination.swiper-pagination-clickable.swiper-pagination-bullets.swiper-pagination-horizontal{bottom: -65px;}
+.swiper-pagination-bullet{background: #1a6b3c !important;}
+.swiper-pagination-bullet-active{background: #1a6b3c !important; width: 20px !important; border-radius: 40px !important;}
+.swiper-button-prev, .swiper-button-next{background-color: #1a6b3c; padding: 10px; border-radius: 12px; cursor: pointer; z-index: 99 !important;}
+.swiper-button-prev svg, .swiper-button-next svg{width:15px !important; height: 15px !important; fill: #f5f0e8 !important; color: #f5f0e8;}
+.swiper-button-next{bottom: -75px !important; top: auto !important; right: 40% !important}
+.swiper-button-prev{bottom: -75px !important; top: auto !important; left: 40% !important}
