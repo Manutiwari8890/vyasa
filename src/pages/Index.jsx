@@ -291,7 +291,7 @@ export function Index({section}){
                             </div>
                         </div>
                     </div>
-                    <p className="my-8 font-mono text-sm text-muted text-center">Enterprise / Hospital plans → Contact us directly  ·  Annual = 10× monthly</p>
+                    <p className="my-8 font-mono text-sm text-muted text-center">Enterprise / Hospital plans → Contact us directly  ·  Annual = 10× monthly</p> 
                     <div className="bg-gradient-to-br from-[#1a6b3c] to-[#0f4a28] mt-20 p-20 rounded-4xl border border-[#1a6b3c66]" ref={section[4]}>
                         <div className="text-center">
                             <div className="text-orange bg-white/10 border border-white/20 px-8 py-2 w-max mx-auto rounded-full text-xs font-moto"><span className="inline-block w-3 h-3 rounded-full bg-orange mr-2 -mb-[2px]"></span> 7 of 10 pilot spots remaining</div>
